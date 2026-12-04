@@ -16,6 +16,7 @@ button{font-family:var(--sans);cursor:pointer}
 .btn-primary:hover{background:#2e2b27;transform:translateY(-2px)}
 .stats-row{max-width:1200px;margin:0 auto;padding:0 48px;display:grid;grid-template-columns:repeat(4,1fr);border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .stat:first-child{padding-left:0}
+.stat:not(:first-child){padding-left:28px}
 .stat:last-child{border-right:none}
 .stat-label{font-size:13px;color:var(--ink-light);line-height:1.4}
 .sec-alt{background:var(--bg-alt)}
