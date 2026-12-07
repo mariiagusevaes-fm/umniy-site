@@ -1415,12 +1415,13 @@ section, .hero, .hero-stats, footer { max-width: 100vw; overflow-x: hidden; }
   .hero { padding-top: 100px; min-height: 100svh !important; box-sizing: border-box; }
   .hero-top {
     padding: 16px 20px 0 !important;
-    flex-direction: column; gap: 4px;
+    flex-direction: column; gap: 12px;
   }
-  .hero-meta { align-items: flex-start; }
+  .hero-meta { align-items: flex-start; gap: 0; }
+  .hero-meta > span:not(.hero-slots) { display: none; }
   .eyebrow-full, .slots-full { display: none; }
   .eyebrow-short, .slots-short { display: inline; }
-  .hero-headline-wrap { padding: 6px 20px 0 !important; }
+  .hero-headline-wrap { padding: 16px 20px 0 !important; }
   .hero-headline { font-size: clamp(30px, 9vw, 42px); line-height: 1.1; }
   .hero-headline br.br-desktop-only { display: none; }
   .hero-seo-sub { font-size: 15px; margin-top: 12px; line-height: 1.55; }
