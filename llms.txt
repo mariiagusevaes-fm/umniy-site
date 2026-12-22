@@ -1,0 +1,35 @@
+# Forma Studio
+
+> Forma Studio — веб-студия (Москва и Барселона), с 2015 года разрабатывает продающие сайты и мобильные приложения с SEO и ИИ для малого бизнеса в России и русскоязычных предпринимателей в Испании. Запуск сайта за 7–21 день. Основатель — Мария Гусева.
+
+## Основные страницы
+
+- [Главная](https://umniy-site.ru/): сайты и приложения с SEO и ИИ для бизнеса в России и русскоязычных предпринимателей в Испании
+- [Мобильные приложения](https://umniy-site.ru/prilozhenie): разработка приложений под ключ для iOS и Android на React Native
+- [Бизнес в Испании](https://umniy-site.ru/ispaniya): сайты для русскоязычного бизнеса в Испании
+
+## Нишевые страницы — Россия
+
+- [Сайт для бухгалтера](https://umniy-site.ru/buhgalter)
+- [Сайт для психолога](https://umniy-site.ru/psiholog)
+- [Сайт для тренера и фитнес-клуба](https://umniy-site.ru/trener)
+- [Сайт для салона красоты](https://umniy-site.ru/salon)
+
+## Нишевые страницы — русскоязычный бизнес в Испании
+
+- [Бухгалтер и gestor в Испании](https://umniy-site.ru/buhgalter-v-ispanii)
+- [Психолог в Испании](https://umniy-site.ru/psiholog-v-ispanii)
+- [Тренер в Испании](https://umniy-site.ru/trener-v-ispanii)
+- [Консультант и эксперт в Испании](https://umniy-site.ru/konsultant-v-ispanii)
+- [Риэлтор и недвижимость в Испании](https://umniy-site.ru/nedvizhimost-ispaniya)
+- [Салон красоты в Испании](https://umniy-site.ru/salon-krasoty-ispaniya)
+- [Ресторан и кафе в Испании](https://umniy-site.ru/restoran-ispaniya)
+- [Языковая школа в Испании](https://umniy-site.ru/shkola-inostrannyh-yazykov)
+
+## Блог
+
+- [Блог Forma Studio](https://umniy-site.ru/blog): статьи о разработке сайтов, SEO и ИИ-инструментах для малого бизнеса
+
+## Полный список страниц
+
+См. [sitemap.xml](https://umniy-site.ru/sitemap.xml)
